@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PROTECHSEG MONITORAMENTO</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --preto: #0c0c0c;
+      --laranja: #ff7b00;
+      --branco: #ffffff;
+      --cinza: #f5f5f5;
+      --max-width: 1200px;
+    }
+
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{
+      font-family:'Inter',sans-serif;
+      background:var(--cinza);
+      color:var(--preto);
+      line-height:1.6;
+    }
+
+    header{
+      background:var(--preto);
+      color:var(--branco);
+      position:sticky;
+      top:0;
+      z-index:100;
+      box-shadow:0 2px 10px rgba(0,0,0,0.4);
+    }
+
+    .container{
+      max-width:var(--max-width);
+      margin:0 auto;
+      padding:16px 24px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+    }
+
+    .logo{
+      font-size:22px;
+      font-weight:800;
+      color:var(--laranja);
+    }
+
+    nav ul{
+      list-style:none;
+      display:flex;
+      gap:24px;
+    }
+
+    nav a{
+      color:var(--branco);
+      text-decoration:none;
+      font-weight:600;
+      transition:0.3s;
+    }
+
+    nav a:hover{color:var(--laranja)}
+
+    /* Hero */
+    .hero{
+      background:url('Imagem do WhatsApp de 2025-11-04 à(s) 13.40.13_519768f0.jpg') center/cover no-repeat;
+      height:80vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      color:var(--branco);
+      text-align:center;
+      position:relative;
+    }
+
+    .hero::before{
+      content:"";
+      position:absolute;
+      inset:0;
+      background:rgba(0,0,0,0.6);
+    }
+
+    .hero-content{
+      position:relative;
+      z-index:2;
+      max-width:800px;
+      padding:20px;
+    }
+
+    .hero h1{
+      font-size:48px;
+      font-weight:800;
+      color:var(--laranja);
+    }
+
+    .hero p{
+      font-size:18px;
+      margin-top:12px;
+      color:var(--branco);
+    }
+
+    /* Sobre */
+    section{
+      padding:60px 20px;
+    }
+
+    #sobre{
+      background:var(--branco);
+    }
+
+    #sobre h2, #servicos h2, #contato h2{
+      text-align:center;
+      font-size:32px;
+      color:var(--laranja);
+      margin-bottom:20px;
+    }
+
+    #sobre p{
+      max-width:900px;
+      margin:0 auto;
+      text-align:center;
+      color:#333;
+      font-size:17px;
+    }
+
+    /* Serviços */
+    #servicos{
+      background:var(--cinza);
+    }
+
+    .servicos-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+      gap:24px;
+      max-width:var(--max-width);
+      margin:0 auto;
+    }
+
+    .servico{
+      background:var(--branco);
+      border-radius:10px;
+      box-shadow:0 4px 12px rgba(0,0,0,0.1);
+      overflow:hidden;
+      transition:transform 0.3s;
+    }
+
+    .servico:hover{transform:translateY(-6px)}
+
+    .servico img{
+      width:100%;
+      height:200px;
+      object-fit:cover;
+    }
+
+    .servico h3{
+      color:var(--laranja);
+      font-size:20px;
+      margin:16px;
+    }
+
+    .servico p{
+      margin:0 16px 20px;
+      color:#333;
+      font-size:15px;
+    }
+
+    /* Contato */
+    #contato{
+      background:var(--preto);
+      color:var(--branco);
+      text-align:center;
+    }
+
+    #contato p{
+      font-size:18px;
+    }
+
+    footer{
+      background:#111;
+      color:#ccc;
+      text-align:center;
+      padding:16px;
+      font-size:14px;
+    }
+
+    /* Botão WhatsApp */
+    .whatsapp-btn{
+      position:fixed;
+      bottom:20px;
+      left:50%;
+      transform:translateX(-50%);
+      background:#25d366;
+      color:white;
+      border:none;
+      border-radius:50px;
+      padding:14px 22px;
+      font-weight:600;
+      font-size:16px;
+      display:flex;
+      align-items:center;
+      gap:10px;
+      box-shadow:0 4px 10px rgba(0,0,0,0.3);
+      cursor:pointer;
+      text-decoration:none;
+      z-index:1000;
+    }
+
+    .whatsapp-btn:hover{background:#1ebe5d}
+
+    .whatsapp-btn img{
+      width:24px;
+      height:24px;
+    }
+
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="logo">PROTECHSEG MONITORAMENTO</div>
+      <nav>
+        <ul>
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section id="inicio" class="hero">
+    <div class="hero-content">
+      <h1>PROTECHSEG MONITORAMENTO</h1>
+      <p>Protegendo o que é mais importante para você. Monitoramento 24h, alarmes, câmeras e muito mais.</p>
+    </div>
+  </section>
+
+  <section id="sobre">
+    <h2>Sobre Nós</h2>
+    <p>A PROTECHSEG MONITORAMENTO é especializada em segurança eletrônica e monitoramento 24 horas. Atuamos com soluções modernas para residências, empresas e condomínios, garantindo proteção e tranquilidade a nossos clientes.</p>
+  </section>
+
+  <section id="servicos">
+    <h2>Nossos Serviços</h2>
+    <div class="servicos-grid">
+      <div class="servico">
+        <img src="Imagem do WhatsApp de 2025-11-04 à(s) 13.40.14_9e111da8.jpg" alt="Monitoramento 24h">
+        <h3>Monitoramento 24h</h3>
+        <p>Equipe treinada e central de monitoramento pronta para agir a qualquer hora do dia.</p>
+      </div>
+      <div class="servico">
+        <img src="IMG-20251031-WA0015[1].jpg" alt="Instalação de Alarmes">
+        <h3>Alarmes e Sensores</h3>
+        <p>Instalação de sistemas de alarme e sensores com tecnologia de ponta para máxima segurança.</p>
+      </div>
+      <div class="servico">
+        <img src="IMG-20251031-WA0015[2].jpg" alt="Câmeras de Segurança">
+        <h3>Câmeras e Acesso</h3>
+        <p>Soluções completas em câmeras, gravação e controle de acesso com monitoramento remoto.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contato">
+    <h2>Contato</h2>
+    <p>Entre em contato conosco e solicite um orçamento sem compromisso.</p>
+    <p>📞 (51) 99622-4684</p>
+  </section>
+
+  <footer>
+    © <span id="year"></span> PROTECHSEG MONITORAMENTO - Todos os direitos reservados
+  </footer>
+
+  <a class="whatsapp-btn" href="https://wa.me/5551996224684?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20os%20serviços%20da%20Protechseg." target="_blank">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp"> Fale Conosco
+  </a>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
